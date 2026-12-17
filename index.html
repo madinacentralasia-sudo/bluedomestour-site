@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blue Domes Travel — Tours in Uzbekistan</title>
+<meta name="claude:search" content="A travel agency website for tours in Uzbekistan, in English, Russian and Uzbek with a language switch. Visitors browse destinations such as Samarkand, Bukhara, Khiva, Tashkent and mountain resorts, plus guide, excursion, hotel, food and taxi services. Light ivory page with lapis and turquoise dome logo. A tour company landing page.">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Blue Domes Travel — tours in Uzbekistan: Samarkand, Bukhara, Khiva, Tashkent, Chimgan, Charvak, Zaamin and more. Guides, excursions, hotels, taxi.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='3' r='2' fill='%23B8891C'/%3E%3Cpath d='M9 31C9 20 17 14 24 9c7 5 15 11 15 22Z' fill='%231F7FA0'/%3E%3Crect x='11' y='31' width='26' height='7' fill='%2314284F'/%3E%3Crect x='7' y='38' width='34' height='4' fill='%2314284F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14284F;--teal:#1F7FA0;--teal-d:#17708E;--sky:#8FD0DD;--gold:#D4A73A;--gold-d:#B8891C;--ground:#FBF8F2;--tint:#F1ECE2;--line:#E6DFD2;--text:#4A5568}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;font:16px/1.6 Manrope,system-ui,sans-serif;color:var(--navy);background:var(--ground);overflow-x:clip}
+a{color:var(--navy)}a:hover{color:var(--teal)}
+img,svg{display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;margin:0;color:var(--navy);letter-spacing:-.01em}
+p{margin:0}
+.tag{font-size:13px;font-weight:700;color:var(--gold-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;font:700 15px Manrope,sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-gold{background:var(--gold);color:var(--navy)}.btn-gold:hover{background:#E0B64B;color:var(--navy)}
+.btn-dark{background:var(--navy);color:#fff}.btn-dark:hover{background:#0d1c3a;color:#fff}
+.btn-teal{background:var(--teal-d);color:#fff}.btn-teal:hover{color:#fff}
+.btn-line{border-color:var(--navy);color:var(--navy);background:transparent}.btn-line:hover{background:var(--navy);color:#fff}
+.btn.big{min-height:58px;font-size:18px}
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo span{white-space:nowrap}
+.logo b{display:block;font-family:'DM Serif Display',serif;font-weight:400;font-size:26px;line-height:1;color:var(--navy)}
+.logo small{display:block;font-size:10px;font-weight:700;letter-spacing:.28em;color:var(--teal-d);margin-top:5px}
+nav.main{display:flex;gap:26px;font-size:15px;font-weight:600}
+nav.main a{text-decoration:none}
+.right{display:flex;align-items:center;gap:10px}
+.langs{display:flex;gap:2px;background:var(--tint);border-radius:999px;padding:4px}
+.langs button{border:0;background:transparent;color:var(--navy);font:700 13px Manrope,sans-serif;min-width:42px;min-height:36px;border-radius:999px;cursor:pointer}
+.langs button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.burger{display:none;border:0;background:transparent;width:44px;height:44px;cursor:pointer;color:var(--navy)}
+@media (max-width:980px){
+ nav.main{display:none;position:absolute;left:0;right:0;top:76px;background:#fff;flex-direction:column;gap:0;border-bottom:1px solid var(--line);padding:8px 24px 16px}
+ nav.main.open{display:flex}
+ nav.main a{padding:12px 0;border-bottom:1px solid var(--tint)}
+ .burger{display:inline-flex;align-items:center;justify-content:center}
+ .call-top{display:none}
+}
+@media (max-width:600px){.wrap{padding:0 16px}.logo svg{width:34px;height:34px}.logo b{font-size:21px}.logo small{letter-spacing:.12em;font-size:9px}.langs button{min-width:34px;font-size:12px}.bar{gap:6px}.right{gap:4px}}
+/* hero */
+.hero{position:relative;min-height:min(86vh,820px);display:flex;align-items:flex-end;overflow:hidden;background:#cfdde2}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.hero-in{position:relative;width:100%;padding-top:120px;padding-bottom:64px}
+.hero-card{background:rgba(255,255,255,.95);border-radius:28px;padding:40px 44px;max-width:620px;box-shadow:0 30px 80px rgba(20,40,79,.18);display:flex;flex-direction:column;gap:18px}
+.hero-card h1{font-size:clamp(40px,5.4vw,68px);line-height:1.02}
+.hero-card .lead{font-size:19px;color:var(--text)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.hero-credit{position:absolute;right:24px;bottom:24px;background:rgba(255,255,255,.92);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:700;text-decoration:none}
+@media (max-width:700px){.hero{min-height:0;display:block}.hero-img{position:relative;height:300px}.hero-in{padding:0 16px;margin-top:-60px;padding-bottom:32px}.hero-card{padding:28px 24px}.hero-credit{display:none}}
+/* strip */
+.strip{background:#fff;border-bottom:1px solid var(--line)}
+.strip-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;padding-top:26px;padding-bottom:26px}
+.strip-in div{display:flex;align-items:center;gap:14px;color:var(--teal-d)}
+.strip-in b{color:var(--navy);font-size:17px}
+/* sections */
+section{scroll-margin-top:80px}
+.sec{padding:96px 0}
+.sec.tint{background:var(--tint)}
+.head{display:flex;flex-direction:column;gap:12px;max-width:680px;margin-bottom:40px}
+.head h2{font-size:clamp(34px,4.4vw,54px);line-height:1.05}
+.head p{font-size:18px;color:var(--text)}
+.group{font-family:Manrope,sans-serif;font-size:14px;font-weight:800;color:var(--teal-d);text-transform:none;margin:56px 0 18px}
+.head + .group{margin-top:0}
+.group-row{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:56px 0 18px}.group-row .group{margin:0}
+.arrows{display:flex;gap:8px}
+.arr{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--navy);background:#fff;color:var(--navy);font-size:24px;line-height:1;cursor:pointer}
+.arr:hover{background:var(--navy);color:#fff}
+/* photo tiles */
+.ph,.slide,.banner{position:relative;display:block;overflow:hidden;border-radius:22px;background:#dfe9ec;text-decoration:none}
+.ph img,.slide img,.banner img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.ph:hover img,.slide:hover img,.banner:hover img{transform:scale(1.04)}
+.lbl{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(255,255,255,.95);border-radius:16px;padding:14px 18px;display:flex;flex-direction:column;gap:2px;max-width:420px}
+.lbl b{font-family:'DM Serif Display',serif;font-weight:400;font-size:24px;line-height:1.1;color:var(--navy)}
+.lbl small{font-size:14px;color:var(--text);line-height:1.45}
+.ph:focus-visible,.slide:focus-visible,.banner:focus-visible,.svc:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:260px;gap:18px}
+.m-big{grid-column:span 2;grid-row:span 2}
+.m-wide{grid-column:span 2}
+.m-big .lbl b{font-size:34px}
+@media (max-width:900px){.mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:220px}.m-wide{grid-column:span 2}}
+@media (max-width:560px){.mosaic{grid-template-columns:minmax(0,1fr);grid-auto-rows:260px}.m-big,.m-wide{grid-column:auto;grid-row:auto}.m-big .lbl b{font-size:26px}}
+.slider{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin}
+.slide{flex:0 0 clamp(250px,30%,360px);aspect-ratio:3/4;scroll-snap-align:start}
+.banner{aspect-ratio:21/8;min-height:300px}
+.banner-card{position:absolute;left:28px;bottom:28px;max-width:440px;background:rgba(255,255,255,.95);border-radius:20px;padding:26px 28px;display:flex;flex-direction:column;gap:6px}
+.banner-card b{font-family:'DM Serif Display',serif;font-weight:400;font-size:30px;line-height:1.1}
+.banner-card small{font-size:15px;color:var(--text)}
+.banner-card em{font-style:normal;font-weight:800;color:var(--teal-d);font-size:14px;margin-top:6px}
+.banner-card em::after{content:" →"}
+@media (max-width:700px){.banner{aspect-ratio:auto;height:auto;display:flex;flex-direction:column;background:#fff}.banner img{height:240px}.banner-card{position:static;max-width:none;border-radius:0}}
+.svc4{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.svc{background:#fff;border-radius:22px;padding:30px 28px;display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--navy);border:1px solid var(--line);transition:transform .2s,box-shadow .2s}
+.svc:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(20,40,79,.10);color:var(--navy)}
+.svc svg{color:var(--teal-d)}
+.svc b{font-family:'DM Serif Display',serif;font-weight:400;font-size:25px}
+.svc small{font-size:15px;color:var(--text)}
+.tall3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.tall{aspect-ratio:4/5}
+.sq4{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.sq{aspect-ratio:1/1}
+/* cta */
+.cta{position:relative;padding:110px 0;overflow:hidden;background:#cfdde2}
+.cta>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cta-in{position:relative;display:flex;justify-content:flex-end}
+.cta-card{background:rgba(255,255,255,.96);border-radius:28px;padding:40px 44px;max-width:560px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.cta-card h2{font-size:clamp(32px,4vw,48px);line-height:1.05}
+.cta-card p{font-size:18px;color:var(--text);margin-bottom:8px}
+@media (max-width:600px){.cta{padding:56px 0}.cta-card{padding:28px 24px}}
+footer{background:#fff;border-top:1px solid var(--line)}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:28px 24px;font-size:14px;color:var(--text)}
+footer .credits{padding-bottom:24px;font-size:13px;color:var(--text)}footer .credits summary{cursor:pointer;min-height:44px;display:flex;align-items:center}footer .credits a{color:var(--text)}
+/* detail pages */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card .pic{aspect-ratio:16/10;overflow:hidden;background:#dfe9ec}.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:24px}.card p{font-size:15px;color:var(--text)}
+.card .more{margin-top:auto;padding-top:8px;font-weight:800;font-size:14px;color:var(--teal-d);text-decoration:none}
+.card .more::after{content:"";position:absolute;inset:0}
+.card:hover{box-shadow:0 10px 28px rgba(20,40,79,.10)}
+.detail{padding:28px 0 80px}
+.detail .back{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none;color:var(--teal-d)}
+.detail h1{font-size:clamp(40px,5.6vw,66px);line-height:1.02}
+.detail .region{color:var(--gold-d);font-weight:700;margin-top:10px}
+.dban{border-radius:28px;overflow:hidden;aspect-ratio:21/8;background:#dfe9ec;margin:10px 0 30px}.dban img{width:100%;height:100%;object-fit:cover}
+@media (max-width:700px){.dban{aspect-ratio:4/3}}
+.detail .lead{font-size:20px;color:var(--text);max-width:780px;margin:18px 0 34px}
+.f3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-bottom:48px}.f3 div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}.f3 b{display:block;font-size:13px;color:var(--gold-d);margin-bottom:6px}.f3 p{font-size:15px}
+.detail h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:20px}
+.slist{list-style:none;margin:0 0 52px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;counter-reset:s}.slist li{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 22px 22px 66px;position:relative;counter-increment:s}.slist li::before{content:counter(s);position:absolute;left:20px;top:20px;width:32px;height:32px;border-radius:50%;background:#F6EBCF;color:var(--gold-d);font-weight:800;display:flex;align-items:center;justify-content:center}.slist b{display:block;font-family:'DM Serif Display',serif;font-weight:400;font-size:21px;margin-bottom:4px}.slist span{font-size:15px;color:var(--text)}
+.dcta{background:#fff;border:1px solid var(--line);border-radius:26px;padding:34px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;margin-bottom:60px}.dcta h2{margin:0}.dcta p{color:var(--text);margin-top:8px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="logo" viewBox="0 0 48 48"><circle cx="24" cy="3" r="2" fill="#B8891C"/><line x1="24" y1="5" x2="24" y2="9" stroke="#B8891C" stroke-width="2"/><path d="M9 31C9 20 17 14 24 9c7 5 15 11 15 22Z" fill="#1F7FA0"/><path d="M24 9c-4 6-6 13-6 22M24 9c4 6 6 13 6 22" stroke="#8FD0DD" stroke-width="1.6" fill="none"/><rect x="11" y="31" width="26" height="7" fill="#14284F"/><rect x="7" y="38" width="34" height="4" rx="1" fill="#14284F"/></symbol>
+  <symbol id="i-dome" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M32 6v6M14 40c0-14 9-22 18-28 9 6 18 14 18 28Z"/><path d="M32 12c-5 7-7 17-7 28M32 12c5 7 7 17 7 28"/><path d="M12 40h40v8H12zM8 48h48v6H8z"/><path d="M22 54V60M42 54v6"/></symbol>
+  <symbol id="i-minaret" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 58l2-40h12l2 40Z"/><path d="M23 18h18M25 30h14M24 42h16"/><path d="M28 18c0-5 2-8 4-10 2 2 4 5 4 10"/><path d="M6 58h52M8 58V44l6-4 6 4v14M44 58V44l6-4 6 4v14"/></symbol>
+  <symbol id="i-city" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 58h52M10 58V30h12v28M42 58V20h12v38M24 58V36c0-6 4-10 8-12 4 2 8 6 8 12v22"/><path d="M14 36h4M14 44h4M46 28h4M46 36h4M46 44h4"/></symbol>
+  <symbol id="i-mount" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 54l18-28 10 14 8-10 20 24Z"/><path d="M16 35l6-9 5 7M36 35l4-5 5 6"/><circle cx="48" cy="14" r="5"/></symbol>
+  <symbol id="i-lake" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 36l14-20 10 12 8-8 20 16"/><path d="M8 46c4 0 4 3 8 3s4-3 8-3 4 3 8 3 4-3 8-3 4 3 8 3 4-3 8-3M14 55c4 0 4 3 8 3s4-3 8-3 4 3 8 3 4-3 8-3"/></symbol>
+  <symbol id="i-tree" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 8l12 18h-6l10 14h-7l9 12H10l9-12h-7l10-14h-6Z"/><path d="M22 52v6"/><path d="M44 30l7 10h-4l7 10H36"/><path d="M47 50v6M4 58h56"/></symbol>
+  <symbol id="i-guide" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="18" r="7"/><path d="M12 56V40c0-7 5-12 12-12s12 5 12 12v16"/><path d="M40 20l14-6v14l-14 6Z"/></symbol>
+  <symbol id="i-route" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="48" r="5"/><path d="M50 8c-6 0-10 4-10 10 0 8 10 16 10 16s10-8 10-16c0-6-4-10-10-10Z"/><circle cx="50" cy="18" r="3"/><path d="M19 48h18c6 0 9-4 9-8s-3-8-9-8H26c-5 0-8-3-8-7s3-7 8-7h6" stroke-dasharray="3 5"/></symbol>
+  <symbol id="i-car" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 40l4-12c1-3 4-5 7-5h26c3 0 6 2 7 5l4 12v10H8Z"/><path d="M8 40h48M14 30h36"/><circle cx="18" cy="50" r="4"/><circle cx="46" cy="50" r="4"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 50V18M6 38h52v12M58 38v-6c0-4-3-7-7-7H28v13"/><circle cx="17" cy="31" r="5"/></symbol>
+  <symbol id="i-bowl" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 32h52c0 13-11 22-26 22S6 45 6 32Z"/><path d="M14 32c2-6 8-10 18-10s16 4 18 10"/><path d="M24 14c-2 3 2 4 0 7M32 10c-2 3 2 4 0 7M40 14c-2 3 2 4 0 7"/></symbol>
+  <symbol id="i-music" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="22" cy="44" rx="12" ry="14"/><path d="M28 34L52 8M48 6l8 8"/><circle cx="22" cy="44" r="4"/></symbol>
+  <symbol id="i-plate" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><circle cx="32" cy="32" r="14"/><circle cx="32" cy="32" r="4"/><path d="M32 8v10M32 46v10M8 32h10M46 32h10M15 15l7 7M42 42l7 7M49 15l-7 7M22 42l-7 7"/></symbol>
+  <symbol id="i-robe" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 8l8 8 8-8 14 8-4 16-6-2v28H20V30l-6 2-4-16Z"/><path d="M32 16v42M24 8c0 10 4 18 8 22M40 8c0 10-4 18-8 22"/></symbol>
+  <symbol id="i-carpet" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="8" width="40" height="48" rx="2"/><rect x="18" y="14" width="28" height="36"/><path d="M32 20l8 12-8 12-8-12Z"/><path d="M14 56v4M22 56v4M30 56v4M38 56v4M46 56v4M14 4v4M22 4v4M30 4v4M38 4v4M46 4v4"/></symbol>
+  <symbol id="i-craft" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 54l26-26 4 4-26 26Z"/><path d="M36 28c4-10 10-16 20-20-2 10-8 18-16 24"/><path d="M14 46l4 4"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></symbol>
+ </defs>
+</svg>
+
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="#top" aria-label="Blue Domes Travel">
+   <svg width="44" height="44" aria-hidden="true"><use href="#logo"/></svg>
+   <span><b>Blue Domes</b><small>TRAVEL · UZBEKISTAN</small></span>
+  </a>
+  <nav class="main" id="menu" aria-label="Main">
+   <a href="#destinations" data-i18n="nav_dest">Destinations</a>
+   <a href="#services" data-i18n="nav_serv">Services</a>
+   <a href="#stay" data-i18n="nav_stay">Hotels &amp; Food</a>
+   <a href="#shopping" data-i18n="nav_shop">Shopping</a>
+   <a href="#contact" data-i18n="nav_cont">Contact</a>
+  </nav>
+  <div class="right">
+   <div class="langs" role="group" aria-label="Language">
+    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+    <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+    <button type="button" data-lang="uz" aria-pressed="false">UZ</button>
+   </div>
+   <a class="btn btn-dark call-top" href="tel:+998770757060" data-i18n="cta_plan">Plan my trip</a>
+   <button class="burger" type="button" aria-label="Menu" aria-controls="menu" aria-expanded="false">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+   </button>
+  </div>
+ </div>
+</header>
+
+<section id="view" class="detail" hidden>
+ <div class="wrap">
+  <a class="back" id="v-back" href="#destinations">← Back</a>
+  <h1 id="v-title"></h1>
+  <p class="region" id="v-region"></p>
+  <div class="dban"><img id="v-img" alt=""></div>
+  <p class="lead" id="v-intro"></p>
+  <div class="f3" id="v-facts"></div>
+  <h2 id="v-listh"></h2>
+  <ol class="slist" id="v-list"></ol>
+  <div class="dcta"><div><h2 id="v-plan"></h2><p id="v-planp"></p></div><a class="btn btn-dark" href="tel:+998770757060" style="min-height:56px;font-size:17px"><svg width="20" height="20" aria-hidden="true"><use href="#i-phone"/></svg>+998 77 075 70 60</a></div>
+  <h2 id="v-otherh"></h2>
+  <div class="grid" id="v-other"></div>
+ </div>
+</section>
+<main id="top">
+ <section class="hero">
+  <img class="hero-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Registan_square_Samarkand.jpg/960px-Registan_square_Samarkand.jpg" alt="Registan Square in Samarkand at sunset">
+  <div class="wrap hero-in">
+   <div class="hero-card">
+    <span class="tag" data-i18n="hero_tag">Tours across Uzbekistan</span>
+    <h1 data-i18n="hero_h1">Discover the Beauty of Uzbekistan</h1>
+    <p class="lead" data-i18n="hero_sub">Explore ancient cities, rich culture and unforgettable experiences.</p>
+    <div class="row">
+     <a class="btn btn-gold" href="#destinations" data-i18n="hero_btn1">See destinations</a>
+     <a class="btn btn-line" href="tel:+998770757060" data-i18n="hero_btn2">Call us</a>
+    </div>
+   </div>
+  </div>
+  <a class="hero-credit" href="#place-samarkand">Registan · Samarkand →</a>
+ </section>
+
+ <section class="strip">
+  <div class="wrap strip-in">
+   <div><svg width="34" height="34" aria-hidden="true"><use href="#i-guide"/></svg><b data-i18n="fact2">Local guides</b></div>
+   <div><svg width="34" height="34" aria-hidden="true"><use href="#i-route"/></svg><b data-i18n="fact1">13 destinations</b></div>
+   <div><svg width="34" height="34" aria-hidden="true"><use href="#i-car"/></svg><b data-i18n="fact3">Hotel · food · taxi</b></div>
+  </div>
+ </section>
+
+ <section id="destinations" class="sec">
+  <div class="wrap">
+   <div class="head">
+    <span class="tag" data-i18n="dest_tag">Destinations</span>
+    <h2 data-i18n="dest_h2">Where we take you</h2>
+    <p data-i18n="dest_p">Silk Road cities, mountains and lakes, and the holy places of Bukhara.</p>
+   </div>
+   <h3 class="group" data-i18n="g1">Silk Road cities</h3>
+   <div class="mosaic">
+    <a class="ph m-big" href="#place-samarkand"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Registan_square_Samarkand.jpg/960px-Registan_square_Samarkand.jpg" alt="Registan Square, Samarkand" loading="lazy"><span class="lbl"><b data-i18n="d_sam">Samarkand</b><small data-i18n="d_sam_p">Registan Square, Gur-e-Amir and Shah-i-Zinda.</small></span></a>
+    <a class="ph" href="#place-bukhara"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Po-i-Kalyan_in_Bukhara.jpg/960px-Po-i-Kalyan_in_Bukhara.jpg" alt="Po-i-Kalyan, Bukhara" loading="lazy"><span class="lbl"><b data-i18n="d_buk">Bukhara</b><small data-i18n="d_buk_p">The Ark fortress, Poi Kalon and old trading domes.</small></span></a>
+    <a class="ph" href="#place-khiva"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Itchan_Kala_Khiva_2012.jpg/960px-Itchan_Kala_Khiva_2012.jpg" alt="Itchan Kala, Khiva" loading="lazy"><span class="lbl"><b data-i18n="d_khi">Khiva</b><small data-i18n="d_khi_p">Itchan Kala — a whole city inside ancient walls.</small></span></a>
+    <a class="ph m-wide" href="#place-tashkent"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Hazrati_Imam_complex.jpg/960px-Hazrati_Imam_complex.jpg" alt="Hazrati Imam complex, Tashkent" loading="lazy"><span class="lbl"><b data-i18n="d_tas">Tashkent</b><small data-i18n="d_tas_p">The capital: Khast Imam, Chorsu Bazaar, metro.</small></span></a>
+   </div>
+
+   <div class="group-row">
+    <h3 class="group" data-i18n="g2">Mountains &amp; nature</h3>
+    <div class="arrows"><button type="button" class="arr" data-dir="-1" aria-label="Previous">‹</button><button type="button" class="arr" data-dir="1" aria-label="Next">›</button></div>
+   </div>
+   <div class="slider" id="slider" tabindex="0" aria-label="Mountains and nature">
+    <a class="slide" href="#place-chimgan"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Greater_Chimgan_Mountain.JPG/960px-Greater_Chimgan_Mountain.JPG" alt="Greater Chimgan mountain" loading="lazy"><span class="lbl"><b data-i18n="d_chm">Chimgan</b><small data-i18n="d_chm_p">Mountain walks in summer, skiing in winter.</small></span></a>
+    <a class="slide" href="#place-amirsoy"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Amirsoy_Mountains.jpg/960px-Amirsoy_Mountains.jpg" alt="Amirsoy ski slopes" loading="lazy"><span class="lbl"><b data-i18n="d_ams">Amirsoy</b><small data-i18n="d_ams_p">Modern mountain resort with cable cars.</small></span></a>
+    <a class="slide" href="#place-charvak"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Uzbekistan_Chimgan_Mountains.jpg/960px-Uzbekistan_Chimgan_Mountains.jpg" alt="Charvak reservoir" loading="lazy"><span class="lbl"><b data-i18n="d_chv">Charvak</b><small data-i18n="d_chv_p">Turquoise lake among the mountains.</small></span></a>
+    <a class="slide" href="#place-zaamin"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Zaamin_National_Park%2C_Uzbekistan.jpg/960px-Zaamin_National_Park%2C_Uzbekistan.jpg" alt="Zaamin National Park" loading="lazy"><span class="lbl"><b data-i18n="d_zaa">Zaamin</b><small data-i18n="d_zaa_p">National park with juniper forests.</small></span></a>
+    <a class="slide" href="#place-shohimardon"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Hazrat_Ali_Shohimardon.jpg/960px-Hazrat_Ali_Shohimardon.jpg" alt="Hazrat Ali shrine, Shohimardon" loading="lazy"><span class="lbl"><b data-i18n="d_sho">Shohimardon</b><small data-i18n="d_sho_p">Mountain village and the Blue Lake.</small></span></a>
+    <a class="slide" href="#place-chirchiq"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Chirchik_River_in_Khodzhikent.jpg/960px-Chirchik_River_in_Khodzhikent.jpg" alt="Chirchiq river" loading="lazy"><span class="lbl"><b data-i18n="d_chr">Chirchiq</b><small data-i18n="d_chr_p">Gateway from Tashkent to the mountains.</small></span></a>
+    <a class="slide" href="#place-nanay"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Nanay_in_Namangan.jpg/960px-Nanay_in_Namangan.jpg" alt="Nanay valley" loading="lazy"><span class="lbl"><b data-i18n="d_nan">Nanay</b><small data-i18n="d_nan_p">Mountain village by a fast river.</small></span></a>
+    <a class="slide" href="#place-kumushkon"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/%D0%9A%D1%83%D0%BC%D1%83%D1%88%D0%BA%D0%B0%D0%BD.jpg/960px-%D0%9A%D1%83%D0%BC%D1%83%D1%88%D0%BA%D0%B0%D0%BD.jpg" alt="Kumushkon" loading="lazy"><span class="lbl"><b data-i18n="d_kum">Kumushkon</b><small data-i18n="d_kum_p">Quiet green valley in the Tashkent mountains.</small></span></a>
+   </div>
+
+   <h3 class="group" data-i18n="g3">Spiritual journeys</h3>
+   <a class="banner" href="#place-yettipir">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Bahaouddin_Naqshbandi_mausoleum_entrance_1.JPG/960px-Bahaouddin_Naqshbandi_mausoleum_entrance_1.JPG" alt="Bahauddin Naqshband complex near Bukhara" loading="lazy">
+    <span class="banner-card"><b data-i18n="d_yet">Yetti Pir — Seven Saints</b><small data-i18n="d_yet_p">A pilgrimage to the shrines of the seven Sufi saints around Bukhara.</small><em data-i18n="more">More</em></span>
+   </a>
+  </div>
+ </section>
+
+ <section id="services" class="sec tint">
+  <div class="wrap">
+   <div class="head"><span class="tag" data-i18n="sv_tag">Tourist services</span><h2 data-i18n="sv_h2">Everything for your trip</h2></div>
+   <div class="svc4">
+    <a class="svc" href="#info-guide"><svg width="40" height="40" aria-hidden="true"><use href="#i-guide"/></svg><b data-i18n="s1">Guide services</b><small data-i18n="s1_p">Local guides who know every street and story.</small></a>
+    <a class="svc" href="#info-excursions"><svg width="40" height="40" aria-hidden="true"><use href="#i-dome"/></svg><b data-i18n="s2">Excursions</b><small data-i18n="s2_p">City walks, day trips and mountain tours.</small></a>
+    <a class="svc" href="#info-routes"><svg width="40" height="40" aria-hidden="true"><use href="#i-route"/></svg><b data-i18n="s3">Travel routes</b><small data-i18n="s3_p">Ready routes, or one planned for your dates.</small></a>
+    <a class="svc" href="#info-taxi"><svg width="40" height="40" aria-hidden="true"><use href="#i-car"/></svg><b data-i18n="s4">Taxi</b><small data-i18n="s4_p">Airport pickup and rides between cities.</small></a>
+   </div>
+  </div>
+ </section>
+
+ <section id="stay" class="sec">
+  <div class="wrap">
+   <div class="head"><span class="tag" data-i18n="st_tag">Stay, eat, feel</span><h2 data-i18n="st_h2">Hotels, food and culture</h2></div>
+   <div class="tall3">
+    <a class="ph tall" href="#info-hotels"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/2012_Bukhara_7515821196_cropped.jpg/960px-2012_Bukhara_7515821196_cropped.jpg" alt="Old Bukhara at sunset" loading="lazy"><span class="lbl"><b data-i18n="h1">Hotels</b><small data-i18n="h1_p">Comfortable hotels in the city centre.</small></span></a>
+    <a class="ph tall" href="#info-food"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Urazmat-Plov.jpg/960px-Urazmat-Plov.jpg" alt="Uzbek plov" loading="lazy"><span class="lbl"><b data-i18n="h2">National food</b><small data-i18n="h2_p">Plov, samsa, lagman. Breakfast and lunch included.</small></span></a>
+    <a class="ph tall" href="#info-culture"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Xivadagi_an%E2%80%99anaviy_musiqa_ansambli.jpg/960px-Xivadagi_an%E2%80%99anaviy_musiqa_ansambli.jpg" alt="Musicians in Khiva" loading="lazy"><span class="lbl"><b data-i18n="h3">Culture</b><small data-i18n="h3_p">Crafts, music and Uzbek hospitality.</small></span></a>
+   </div>
+  </div>
+ </section>
+
+ <section id="shopping" class="sec tint">
+  <div class="wrap">
+   <div class="head"><span class="tag" data-i18n="sh_tag">Shopping &amp; souvenirs</span><h2 data-i18n="sh_h2">Take Uzbekistan home</h2></div>
+   <div class="sq4">
+    <a class="ph sq" href="#info-souvenirs"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Piyola-choynak_2.jpg/960px-Piyola-choynak_2.jpg" alt="Uzbek ceramics" loading="lazy"><span class="lbl"><b data-i18n="b1">Souvenirs</b><small data-i18n="b1_p">Ceramics, suzani and small gifts.</small></span></a>
+    <a class="ph sq" href="#info-clothes"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Adras_and_atlas_fabric_garments.jpg/960px-Adras_and_atlas_fabric_garments.jpg" alt="Atlas and adras silk clothes" loading="lazy"><span class="lbl"><b data-i18n="b2">National clothes</b><small data-i18n="b2_p">Atlas and adras silk, chapan, doppi.</small></span></a>
+    <a class="ph sq" href="#info-carpets"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Carpet_shop%2C_Bukhara_%284934564548%29.jpg/960px-Carpet_shop%2C_Bukhara_%284934564548%29.jpg" alt="Carpet shop in Bukhara" loading="lazy"><span class="lbl"><b data-i18n="b3">Carpets</b><small data-i18n="b3_p">Hand-woven carpets from local masters.</small></span></a>
+    <a class="ph sq" href="#info-crafts"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Artisanat_et_tourisme_%28Khiva%2C_Ouzb%C3%A9kistan%29_%285606264361%29.jpg/960px-Artisanat_et_tourisme_%28Khiva%2C_Ouzb%C3%A9kistan%29_%285606264361%29.jpg" alt="Carved wood from Khiva" loading="lazy"><span class="lbl"><b data-i18n="b4">Handicrafts</b><small data-i18n="b4_p">Wood carving, knives, copper work.</small></span></a>
+   </div>
+  </div>
+ </section>
+
+ <section id="contact" class="cta">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Uzbekistan_Chimgan_Mountains.jpg/960px-Uzbekistan_Chimgan_Mountains.jpg" alt="" loading="lazy">
+  <div class="wrap cta-in">
+   <div class="cta-card">
+    <h2 data-i18n="c_h2">Plan your trip with us</h2>
+    <p data-i18n="c_p">Tell us your dates and wishes — we will send a route and a price.</p>
+    <a class="btn btn-dark big" href="tel:+998770757060"><svg width="20" height="20" aria-hidden="true"><use href="#i-phone"/></svg>+998 77 075 70 60</a>
+   </div>
+  </div>
+ </section>
+</main>
+
+
+<footer>
+ <div class="wrap in">
+  <span>© <span id="yr"></span> Blue Domes Travel</span>
+  <span><span data-i18n="f_city">Tashkent, Uzbekistan</span> · <a href="tel:+998770757060">+998 77 075 70 60</a></span>
+ </div>
+<details class="credits wrap"><summary data-i18n="cred">Photo credits</summary><p><span data-i18n="cred_p">Photos from Wikimedia Commons; authors and licences are on each file page:</span> <a href="https://commons.wikimedia.org/wiki/File:Registan_square_Samarkand.jpg">Registan square Samarkand</a>, <a href="https://commons.wikimedia.org/wiki/File:Po-i-Kalyan_in_Bukhara.jpg">Po-i-Kalyan in Bukhara</a>, <a href="https://commons.wikimedia.org/wiki/File:Itchan_Kala_Khiva_2012.jpg">Itchan Kala Khiva 2012</a>, <a href="https://commons.wikimedia.org/wiki/File:Hazrati_Imam_complex.jpg">Hazrati Imam complex</a>, <a href="https://commons.wikimedia.org/wiki/File:Greater_Chimgan_Mountain.JPG">Greater Chimgan Mountain</a>, <a href="https://commons.wikimedia.org/wiki/File:Amirsoy_Mountains.jpg">Amirsoy Mountains</a>, <a href="https://commons.wikimedia.org/wiki/File:Uzbekistan_Chimgan_Mountains.jpg">Uzbekistan Chimgan Mountains</a>, <a href="https://commons.wikimedia.org/wiki/File:Chirchik_River_in_Khodzhikent.jpg">Chirchik River in Khodzhikent</a>, <a href="https://commons.wikimedia.org/wiki/File:Nanay_in_Namangan.jpg">Nanay in Namangan</a>, <a href="https://commons.wikimedia.org/wiki/File:%D0%9A%D1%83%D0%BC%D1%83%D1%88%D0%BA%D0%B0%D0%BD.jpg">Кумушкан</a>, <a href="https://commons.wikimedia.org/wiki/File:Zaamin_National_Park%2C_Uzbekistan.jpg">Zaamin National Park, Uzbekistan</a>, <a href="https://commons.wikimedia.org/wiki/File:Hazrat_Ali_Shohimardon.jpg">Hazrat Ali Shohimardon</a>, <a href="https://commons.wikimedia.org/wiki/File:Bahaouddin_Naqshbandi_mausoleum_entrance_1.JPG">Bahaouddin Naqshbandi mausoleum entrance 1</a>, <a href="https://commons.wikimedia.org/wiki/File:2012_Bukhara_7515821196_cropped.jpg">2012 Bukhara 7515821196 cropped</a>, <a href="https://commons.wikimedia.org/wiki/File:Urazmat-Plov.jpg">Urazmat-Plov</a>, <a href="https://commons.wikimedia.org/wiki/File:Xivadagi_an%E2%80%99anaviy_musiqa_ansambli.jpg">Xivadagi an’anaviy musiqa ansambli</a>, <a href="https://commons.wikimedia.org/wiki/File:Piyola-choynak_2.jpg">Piyola-choynak 2</a>, <a href="https://commons.wikimedia.org/wiki/File:Adras_and_atlas_fabric_garments.jpg">Adras and atlas fabric garments</a>, <a href="https://commons.wikimedia.org/wiki/File:Carpet_shop%2C_Bukhara_%284934564548%29.jpg">Carpet shop, Bukhara (4934564548)</a>, <a href="https://commons.wikimedia.org/wiki/File:Artisanat_et_tourisme_%28Khiva%2C_Ouzb%C3%A9kistan%29_%285606264361%29.jpg">Artisanat et tourisme (Khiva, Ouzbékistan) (5606264361)</a>.</p></details>
+</footer>
+
+<script src="data.js"></script>
+<script>var IMG={"sam": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Registan_square_Samarkand.jpg/960px-Registan_square_Samarkand.jpg", "buk": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Po-i-Kalyan_in_Bukhara.jpg/960px-Po-i-Kalyan_in_Bukhara.jpg", "khi": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Itchan_Kala_Khiva_2012.jpg/960px-Itchan_Kala_Khiva_2012.jpg", "tas2": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Hazrati_Imam_complex.jpg/960px-Hazrati_Imam_complex.jpg", "chm": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Greater_Chimgan_Mountain.JPG/960px-Greater_Chimgan_Mountain.JPG", "ams": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Amirsoy_Mountains.jpg/960px-Amirsoy_Mountains.jpg", "chv": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Uzbekistan_Chimgan_Mountains.jpg/960px-Uzbekistan_Chimgan_Mountains.jpg", "chr": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Chirchik_River_in_Khodzhikent.jpg/960px-Chirchik_River_in_Khodzhikent.jpg", "nan": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Nanay_in_Namangan.jpg/960px-Nanay_in_Namangan.jpg", "kum": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/%D0%9A%D1%83%D0%BC%D1%83%D1%88%D0%BA%D0%B0%D0%BD.jpg/960px-%D0%9A%D1%83%D0%BC%D1%83%D1%88%D0%BA%D0%B0%D0%BD.jpg", "zaa": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Zaamin_National_Park%2C_Uzbekistan.jpg/960px-Zaamin_National_Park%2C_Uzbekistan.jpg", "sho": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Hazrat_Ali_Shohimardon.jpg/960px-Hazrat_Ali_Shohimardon.jpg", "yet": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Bahaouddin_Naqshbandi_mausoleum_entrance_1.JPG/960px-Bahaouddin_Naqshbandi_mausoleum_entrance_1.JPG", "hotel": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/2012_Bukhara_7515821196_cropped.jpg/960px-2012_Bukhara_7515821196_cropped.jpg", "plov": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Urazmat-Plov.jpg/960px-Urazmat-Plov.jpg", "music": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Xivadagi_an%E2%80%99anaviy_musiqa_ansambli.jpg/960px-Xivadagi_an%E2%80%99anaviy_musiqa_ansambli.jpg", "cer": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Piyola-choynak_2.jpg/960px-Piyola-choynak_2.jpg", "cloth": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Adras_and_atlas_fabric_garments.jpg/960px-Adras_and_atlas_fabric_garments.jpg", "carpet": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Carpet_shop%2C_Bukhara_%284934564548%29.jpg/960px-Carpet_shop%2C_Bukhara_%284934564548%29.jpg", "craft": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Artisanat_et_tourisme_%28Khiva%2C_Ouzb%C3%A9kistan%29_%285606264361%29.jpg/960px-Artisanat_et_tourisme_%28Khiva%2C_Ouzb%C3%A9kistan%29_%285606264361%29.jpg"};</script>
+<script>
+var T={
+en:{nav_dest:"Destinations",nav_serv:"Services",nav_stay:"Hotels & Food",nav_shop:"Shopping",nav_cont:"Contact",cta_plan:"Plan my trip",
+hero_tag:"Tours across Uzbekistan",hero_h1:"Discover the Beauty of Uzbekistan",hero_sub:"Explore ancient cities, rich culture and unforgettable experiences.",hero_btn1:"See destinations",hero_btn2:"Call us",fact1:"13 destinations",fact2:"Local guides",fact3:"Hotel · food · taxi",
+dest_tag:"Destinations",dest_h2:"Where we take you",dest_p:"Silk Road cities, mountains and lakes, and the holy places of Bukhara.",g1:"Silk Road cities",g2:"Mountains & nature",g3:"Spiritual journeys",
+d_sam:"Samarkand",d_sam_p:"Registan Square, Gur-e-Amir and Shah-i-Zinda.",d_buk:"Bukhara",d_buk_p:"The Ark fortress, Poi Kalon and old trading domes.",d_khi:"Khiva",d_khi_p:"Itchan Kala — a whole city inside ancient walls.",d_tas:"Tashkent",d_tas_p:"The capital: Khast Imam, Chorsu Bazaar, metro.",
+d_chm:"Chimgan",d_chm_p:"Mountain walks in summer, skiing in winter.",d_ams:"Amirsoy",d_ams_p:"Modern mountain resort with cable cars.",d_chv:"Charvak",d_chv_p:"Turquoise lake among the mountains.",d_chr:"Chirchiq",d_chr_p:"Gateway from Tashkent to the mountains.",d_nan:"Nanay",d_nan_p:"Mountain village by a fast river.",d_kum:"Kumushkon",d_kum_p:"Quiet green valley in the Tashkent mountains.",d_zaa:"Zaamin",d_zaa_p:"National park with juniper forests.",d_sho:"Shohimardon",d_sho_p:"Mountain village and the Blue Lake.",d_yet:"Yetti Pir — Seven Saints",d_yet_p:"A pilgrimage to the shrines of the seven Sufi saints around Bukhara.",
+sv_tag:"Tourist services",sv_h2:"Everything for your trip",s1:"Guide services",s1_p:"Local guides who know every street and story.",s2:"Excursions",s2_p:"City walks, day trips and mountain tours.",s3:"Travel routes",s3_p:"Ready routes, or one planned for your dates.",s4:"Taxi",s4_p:"Airport pickup and rides between cities.",
+st_tag:"Stay, eat, feel",st_h2:"Hotels, food and culture",h1:"Hotels",h1_p:"Comfortable hotels in the city centre.",h2:"National food",h2_p:"Plov, samsa, lagman. Breakfast and lunch included.",h3:"Culture",h3_p:"Crafts, music and Uzbek hospitality.",
+sh_tag:"Shopping & souvenirs",sh_h2:"Take Uzbekistan home",b1:"Souvenirs",b1_p:"Ceramics, suzani and small gifts.",b2:"National clothes",b2_p:"Atlas and adras silk, chapan, doppi.",b3:"Carpets",b3_p:"Hand-woven carpets from local masters.",b4:"Handicrafts",b4_p:"Wood carving, knives, copper work.",
+c_h2:"Plan your trip with us",c_p:"Tell us your dates and wishes — we will send a route and a price.",f_city:"Tashkent, Uzbekistan",cred:"Photo credits",cred_p:"Photos from Wikimedia Commons; authors and licences are on each file page:",title:"Blue Domes Travel — Tours in Uzbekistan"},
+ru:{nav_dest:"Направления",nav_serv:"Услуги",nav_stay:"Отели и еда",nav_shop:"Покупки",nav_cont:"Контакты",cta_plan:"Спланировать поездку",
+hero_tag:"Туры по Узбекистану",hero_h1:"Откройте красоту Узбекистана",hero_sub:"Древние города, богатая культура и незабываемые впечатления.",hero_btn1:"Смотреть направления",hero_btn2:"Позвонить",fact1:"13 направлений",fact2:"Местные гиды",fact3:"Отель · питание · такси",
+dest_tag:"Направления",dest_h2:"Куда мы вас отвезём",dest_p:"Города Шёлкового пути, горы и озёра, святые места Бухары.",g1:"Города Шёлкового пути",g2:"Горы и природа",g3:"Духовные поездки",
+d_sam:"Самарканд",d_sam_p:"Площадь Регистан, Гур-Эмир и Шахи-Зинда.",d_buk:"Бухара",d_buk_p:"Крепость Арк, Пои-Калян и старинные торговые купола.",d_khi:"Хива",d_khi_p:"Ичан-Кала — целый город внутри древних стен.",d_tas:"Ташкент",d_tas_p:"Столица: Хазрати Имам, базар Чорсу, метро.",
+d_chm:"Чимган",d_chm_p:"Горные прогулки летом, лыжи зимой.",d_ams:"Амирсой",d_ams_p:"Современный горный курорт с канатными дорогами.",d_chv:"Чарвак",d_chv_p:"Бирюзовое озеро среди гор.",d_chr:"Чирчик",d_chr_p:"Ворота из Ташкента в горы.",d_nan:"Нанай",d_nan_p:"Горный посёлок у быстрой реки.",d_kum:"Кумушкан",d_kum_p:"Тихая зелёная долина в Ташкентских горах.",d_zaa:"Заамин",d_zaa_p:"Национальный парк с арчовыми лесами.",d_sho:"Шахимардан",d_sho_p:"Горный посёлок и Голубое озеро.",d_yet:"Етти Пир — семь святых",d_yet_p:"Паломничество к святыням семи суфийских святых вокруг Бухары.",
+sv_tag:"Туристические услуги",sv_h2:"Всё для вашей поездки",s1:"Услуги гида",s1_p:"Местные гиды, которые знают каждую улицу и историю.",s2:"Экскурсии",s2_p:"Прогулки по городу, поездки на день и туры в горы.",s3:"Маршруты",s3_p:"Готовые маршруты или маршрут под ваши даты.",s4:"Такси",s4_p:"Встреча в аэропорту и поездки между городами.",
+st_tag:"Жильё, еда, впечатления",st_h2:"Отели, еда и культура",h1:"Отели",h1_p:"Удобные отели в центре города.",h2:"Национальная кухня",h2_p:"Плов, самса, лагман. Завтрак и обед включены.",h3:"Культура",h3_p:"Ремёсла, музыка и узбекское гостеприимство.",
+sh_tag:"Покупки и сувениры",sh_h2:"Увезите Узбекистан с собой",b1:"Сувениры",b1_p:"Керамика, сюзане и небольшие подарки.",b2:"Национальная одежда",b2_p:"Шёлк атлас и адрас, чапан, тюбетейка.",b3:"Ковры",b3_p:"Ковры ручной работы от местных мастеров.",b4:"Ремёсла",b4_p:"Резьба по дереву, ножи, изделия из меди.",
+c_h2:"Спланируйте поездку с нами",c_p:"Напишите даты и пожелания — мы пришлём маршрут и цену.",f_city:"Ташкент, Узбекистан",cred:"Авторы фото",cred_p:"Фото с Wikimedia Commons; авторы и лицензии указаны на странице каждого файла:",title:"Blue Domes Travel — туры по Узбекистану"},
+uz:{nav_dest:"Yo'nalishlar",nav_serv:"Xizmatlar",nav_stay:"Mehmonxona va taom",nav_shop:"Xaridlar",nav_cont:"Aloqa",cta_plan:"Sayohatni rejalash",
+hero_tag:"O'zbekiston bo'ylab turlar",hero_h1:"O'zbekiston go'zalligini kashf eting",hero_sub:"Qadimiy shaharlar, boy madaniyat va unutilmas taassurotlar.",hero_btn1:"Yo'nalishlarni ko'rish",hero_btn2:"Qo'ng'iroq qilish",fact1:"13 ta yo'nalish",fact2:"Mahalliy gidlar",fact3:"Mehmonxona · ovqat · taksi",
+dest_tag:"Yo'nalishlar",dest_h2:"Sizni qayerga olib boramiz",dest_p:"Ipak yo'li shaharlari, tog'lar va ko'llar, Buxoroning muqaddas joylari.",g1:"Ipak yo'li shaharlari",g2:"Tog'lar va tabiat",g3:"Ziyorat safarlari",
+d_sam:"Samarqand",d_sam_p:"Registon maydoni, Go'ri Amir va Shohi Zinda.",d_buk:"Buxoro",d_buk_p:"Ark qal'asi, Poi Kalon va qadimiy savdo toqlari.",d_khi:"Xiva",d_khi_p:"Ichan qal'a — qadimiy devorlar ichidagi butun shahar.",d_tas:"Toshkent",d_tas_p:"Poytaxt: Hazrati Imom, Chorsu bozori, metro.",
+d_chm:"Chimyon",d_chm_p:"Yozda tog' sayri, qishda chang'i.",d_ams:"Amirsoy",d_ams_p:"Kanat yo'llari bor zamonaviy tog' kurorti.",d_chv:"Chorvoq",d_chv_p:"Tog'lar orasidagi moviy ko'l.",d_chr:"Chirchiq",d_chr_p:"Toshkentdan tog'larga kirish darvozasi.",d_nan:"Nanay",d_nan_p:"Tez oqar daryo bo'yidagi tog' qishlog'i.",d_kum:"Kumushkon",d_kum_p:"Toshkent tog'laridagi sokin yashil vodiy.",d_zaa:"Zomin",d_zaa_p:"Archa o'rmonlari bor milliy bog'.",d_sho:"Shohimardon",d_sho_p:"Tog' qishlog'i va Ko'kko'l.",d_yet:"Yetti pir",d_yet_p:"Buxoro atrofidagi yetti so'fiy avliyo maqbaralariga ziyorat.",
+sv_tag:"Turistik xizmatlar",sv_h2:"Sayohatingiz uchun hammasi",s1:"Gid xizmatlari",s1_p:"Har bir ko'cha va tarixni biladigan mahalliy gidlar.",s2:"Ekskursiyalar",s2_p:"Shahar sayri, bir kunlik safarlar va tog' turlari.",s3:"Sayohat marshrutlari",s3_p:"Tayyor marshrutlar yoki sanalaringizga mos reja.",s4:"Taksi",s4_p:"Aeroportda kutib olish va shaharlararo qatnov.",
+st_tag:"Yashash, taom, madaniyat",st_h2:"Mehmonxonalar, taom va madaniyat",h1:"Mehmonxonalar",h1_p:"Shahar markazidagi qulay mehmonxonalar.",h2:"Milliy taomlar",h2_p:"Palov, somsa, lag'mon. Nonushta va tushlik kiritilgan.",h3:"Madaniyat",h3_p:"Hunarmandchilik, musiqa va o'zbekona mehmondo'stlik.",
+sh_tag:"Xaridlar va suvenirlar",sh_h2:"O'zbekistonni o'zingiz bilan olib keting",b1:"Suvenirlar",b1_p:"Kulolchilik, so'zana va kichik sovg'alar.",b2:"Milliy kiyimlar",b2_p:"Atlas va adras, chopon, do'ppi.",b3:"Gilamlar",b3_p:"Mahalliy ustalarning qo'lda to'qilgan gilamlari.",b4:"Hunarmandchilik buyumlari",b4_p:"Yog'och o'ymakorligi, pichoqlar, mis buyumlar.",
+c_h2:"Sayohatingizni biz bilan rejalang",c_p:"Sanalar va istaklaringizni ayting — marshrut va narxni yuboramiz.",f_city:"Toshkent, O'zbekiston",cred:"Suratlar mualliflari",cred_p:"Suratlar Wikimedia Commons'dan olingan; muallif va litsenziya har bir fayl sahifasida:",title:"Blue Domes Travel — O'zbekiston bo'ylab turlar"}
+};
+function setLang(l){
+ if(!T[l]) l="en";
+ var d=T[l];
+ document.documentElement.lang=l;
+ document.querySelectorAll("[data-i18n]").forEach(function(el){var k=el.getAttribute("data-i18n");if(d[k]!=null)el.textContent=d[k];});
+ document.title=d.title;
+ document.querySelectorAll(".langs button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lang===l?"true":"false");});
+ document.querySelectorAll('[data-i18n="more"]').forEach(function(el){el.textContent=L[l].more;});
+ try{localStorage.setItem("bdt_lang",l);}catch(e){}
+ cur=l; route(false);
+}
+var cur="en";
+function imgSrc(k){return (window.IMG&&IMG[k])||"img/"+k+".jpg";}
+function esc(t){return String(t).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function route(scroll){
+ var h=location.hash.slice(1), m=h.match(/^(place|info)-([a-z]+)$/), v=document.getElementById("view"), main=document.getElementById("top");
+ if(!m||!P[m[2]]){ v.hidden=true; main.hidden=false; if(scroll&&h){var t=document.getElementById(h); if(t) t.scrollIntoView();} return; }
+ var e=P[m[2]], d=e[cur], tx=T[cur], lb=L[cur], isD=e.kind==="d";
+ main.hidden=true; v.hidden=false;
+ document.getElementById("v-back").textContent=lb.back;
+ document.getElementById("v-back").href=isD?"#destinations":"#"+({s:"services",h:"stay",b:"shopping"})[e.t[0]];
+ document.getElementById("v-title").textContent=tx[e.t];
+ document.getElementById("v-region").textContent=isD?d.r:"";
+ var im=document.getElementById("v-img"); im.src=imgSrc(e.img); im.alt=tx[e.t];
+ document.getElementById("v-intro").textContent=d.i;
+ document.getElementById("v-facts").innerHTML=isD?[[lb.best,d.b],[lb.get,d.g],[lb.days,d.d]].map(function(f){return "<div><b>"+esc(f[0])+"</b><p>"+esc(f[1])+"</p></div>";}).join(""):"";
+ document.getElementById("v-facts").hidden=!isD;
+ document.getElementById("v-listh").textContent=isD?lb.see:lb.offer;
+ document.getElementById("v-list").innerHTML=(isD?d.s:d.l).map(function(x){return "<li><b>"+esc(x[0])+"</b><span>"+esc(x[1])+"</span></li>";}).join("");
+ document.getElementById("v-plan").textContent=lb.plan; document.getElementById("v-planp").textContent=lb.plan_p;
+ document.getElementById("v-otherh").textContent=lb.other;
+ var i=ORDER_D.indexOf(m[2]), others=[];
+ for(var k=1;others.length<4;k++){var id=ORDER_D[((i<0?-1:i)+k)%ORDER_D.length]; if(id!==m[2]) others.push(id);}
+ document.getElementById("v-other").innerHTML=others.map(function(id){var o=P[id];return '<article class="card"><div class="pic"><img src="'+imgSrc(o.img)+'" alt="" loading="lazy"></div><div class="body"><h3>'+esc(tx[o.t])+'</h3><p>'+esc(o[cur].i)+'</p><a class="more" href="#place-'+id+'">'+esc(lb.more)+' →</a></div></article>';}).join("");
+ document.title=tx[e.t]+" — Blue Domes Travel";
+ if(scroll) window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",function(){route(true);});
+document.querySelectorAll(".langs button").forEach(function(b){b.addEventListener("click",function(){setLang(b.dataset.lang);});});
+var sl=document.getElementById("slider");
+document.querySelectorAll(".arr").forEach(function(b){b.addEventListener("click",function(){var s=sl.querySelector(".slide");sl.scrollBy({left:(s?s.offsetWidth+18:300)*+b.dataset.dir,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});});});
+sl.addEventListener("keydown",function(e){if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();sl.scrollBy({left:(e.key==="ArrowRight"?1:-1)*300});}});
+var burger=document.querySelector(".burger"),menu=document.getElementById("menu");
+burger.addEventListener("click",function(){var o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o?"true":"false");});
+menu.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){menu.classList.remove("open");burger.setAttribute("aria-expanded","false");});});
+document.getElementById("yr").textContent=new Date().getFullYear();
+var start="en";
+try{start=new URLSearchParams(location.search).get("lang")||localStorage.getItem("bdt_lang")||(navigator.language||"en").slice(0,2);}catch(e){}
+setLang(start); route(true);
+</script>
+</body>
+</html>
